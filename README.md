@@ -1,10 +1,13 @@
-# stars-ui-2-
+﻿# stars-ui-2-
 
 my-ui-project/
 
-├── index.html
+â”œâ”€â”€ index.html
 
-├── script.js
+â”œâ”€â”€ script.js
 
-├── style.css
+â”œâ”€â”€ style.css
+
+
+A tiny note: made with passion by Puppy pilot and @anacondy - reach for the stars.
 
