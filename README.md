@@ -8,3 +8,5 @@ my-ui-project/
 
 ├── style.css
 
+
+A tiny note: made with passion by [Puppy pilot](https://github.com/copilot) and [@anacondy](https://github.com/anacondy) - reach for the stars.
